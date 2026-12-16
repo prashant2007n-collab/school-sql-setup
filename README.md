@@ -13,7 +13,7 @@ This project sets up MySQL Server and VS Code SQLTools on Ubuntu computers.
 Open Terminal and run:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/prashant2007n-collab/school-sql-setup.git
 cd school-sql-setup
 chmod +x setup.sh
 ./setup.sh
